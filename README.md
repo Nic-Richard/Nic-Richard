@@ -1,7 +1,4 @@
 <img src="banner.png" width="100%" alt="Portlore, Miscellary, TraceTray and WikiRacr" />
-
-# Hi, I'm Nic
-
 ## Projects
 
 - **[Portlore](https://portlore.com)**: a cruise port guide for finding the places worth visiting near where you dock. Node.js, OpenStreetMap, Google Places. ([code](https://github.com/Nic-Richard/portlore))
