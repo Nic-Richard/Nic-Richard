@@ -2,8 +2,6 @@
 
 # Hi, I'm Nic
 
-I build web, mobile, and desktop apps, and I care about building software that works well, feels polished, and is genuinely useful.
-
 ## Projects
 
 - **[Portlore](https://portlore.com)**: a cruise port guide for finding the places worth visiting near where you dock. Node.js, OpenStreetMap, Google Places. ([code](https://github.com/Nic-Richard/portlore))
